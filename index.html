@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perez Handyman Chicago - Modern Website Concept</title>
+<style>
+:root{--ink:#111827;--mute:#5b6475;--line:#e5e7eb;--soft:#f5f7f4;--green:#15803d;--green2:#166534}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.banner{background:#111827;color:#d1d5db;font-size:13px;padding:8px 24px;text-align:center}
+.note{background:#fef3c7;color:#78350f;font-size:14px;padding:10px 24px;text-align:center}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:19px;letter-spacing:-0.02em}
+.brand span{color:var(--green)}
+.links{display:flex;gap:22px;align-items:center;font-size:15px;flex-wrap:wrap}
+.links a{text-decoration:none;color:#374151}
+.call{background:var(--green);color:#fff!important;padding:12px 18px;border-radius:10px;font-weight:700}
+.hero{background:linear-gradient(135deg,#f0fdf4 0%,#ffffff 100%);padding:96px 24px;border-bottom:1px solid var(--line)}
+.hero .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:0 0 18px}
+h1{margin:0 0 22px;font-size:58px;line-height:1.05;letter-spacing:-0.03em;font-weight:800}
+.lede{margin:0 0 32px;font-size:19px;line-height:1.6;color:#374151;max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:17px 28px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.btn.primary{background:var(--green);color:#fff}
+.btn.ghost{border:1px solid #9ca3af;color:var(--ink)}
+.card-hero{background:#fff;border-radius:20px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.08);border:1px solid var(--line)}
+.card-hero h3{margin:0 0 6px;font-size:20px}
+.card-hero p{margin:0 0 16px;color:var(--mute);font-size:15px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:15px;gap:12px}
+.row strong{font-weight:700;text-align:right}
+.stars{color:#f59e0b;font-weight:700}
+section{padding:88px 24px}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{margin:0 0 12px;font-size:40px;letter-spacing:-0.02em;font-weight:800}
+.sec-sub{margin:0 0 40px;font-size:18px;color:var(--mute);max-width:660px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.svc{border:1px solid var(--line);border-radius:18px;padding:28px;background:#fff}
+.svc .ico{width:44px;height:44px;border-radius:12px;background:#dcfce7;color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:18px}
+.svc h3{margin:0 0 10px;font-size:20px}
+.svc p{margin:0;font-size:15px;line-height:1.6;color:var(--mute)}
+.placeholder{font-size:13px;color:#92400e;background:#fef3c7;display:inline-block;padding:4px 10px;border-radius:6px;margin-top:14px}
+.quote-box{background:var(--soft);border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.quote-box blockquote{margin:0;font-size:22px;line-height:1.5;font-weight:600}
+.quote-box .meta{color:var(--mute);font-size:15px;line-height:1.6}
+.contact{background:var(--green);color:#fff}
+.contact .sec-sub{color:#dcfce7}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.bigphone{display:inline-block;font-size:40px;font-weight:800;color:#fff;text-decoration:none;letter-spacing:-0.02em;margin:6px 0 24px}
+.form{background:#fff;color:var(--ink);border-radius:20px;padding:32px;display:grid;gap:14px}
+.form label{font-size:13px;font-weight:600;color:var(--mute);display:grid;gap:6px}
+.form input,.form select,.form textarea{padding:13px 14px;border:1px solid #d1d5db;border-radius:10px;font-size:15px;width:100%;font-family:inherit}
+.form textarea{min-height:80px;resize:vertical}
+.form button{background:var(--green);color:#fff;border:none;padding:15px;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.form .ok{display:none;color:#15803d;font-weight:600;font-size:15px}
+footer{padding:48px 24px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .in{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media (max-width:860px){
+  .hero .in,.quote-box,.cgrid{grid-template-columns:1fr}
+  h1{font-size:44px}.sec-head{font-size:32px}
+  .links a:not(.call){display:none}
+  section{padding:64px 20px}.hero{padding:64px 20px}
+}
+</style>
+</head>
+<body>
+
+<div class="banner">Website concept by Gavin Lao. Not affiliated with or endorsed by Perez Handyman Chicago.</div>
+<div class="note">Placeholder content: only the phone number, rating, and one review come from the public listing. Replace everything marked as a placeholder after talking with the owner.</div>
+
+<header>
+  <div class="nav">
+    <div class="brand">Perez <span>Handyman</span></div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+16303199741" class="call">Call (630) 319-9741</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="in">
+    <div>
+      <span class="eyebrow">Plumbing &middot; Handyman &middot; Chicago</span>
+      <h1>Reliable plumbing and handyman work, done right.</h1>
+      <p class="lede">Placeholder intro: who the work is for and what you can expect when you call. Replace with the owner's own words.</p>
+      <div class="btns">
+        <a href="tel:+16303199741" class="btn primary">Call (630) 319-9741</a>
+        <a href="#contact" class="btn ghost">Request a quote</a>
+      </div>
+    </div>
+    <div class="card-hero">
+      <h3>Perez Handyman Chicago</h3>
+      <p>Plumber</p>
+      <div class="row"><span>Phone</span><strong>(630) 319-9741</strong></div>
+      <div class="row"><span>Hours</span><strong>[Confirm with owner]</strong></div>
+      <div class="row"><span>Google rating</span><strong><span class="stars">&#9733;</span> 4.5 &middot; 17 reviews</strong></div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="sec-head">Services</h2>
+    <p class="sec-sub">Placeholder list. Replace with the services the owner actually offers.</p>
+    <div class="grid">
+      <div class="svc"><div class="ico">PL</div><h3>Plumbing repairs</h3><p>Leaks, fixtures, and everyday plumbing fixes.</p><span class="placeholder">Confirm service</span></div>
+      <div class="svc"><div class="ico">HM</div><h3>Handyman work</h3><p>Small repairs and home maintenance.</p><span class="placeholder">Confirm service</span></div>
+      <div class="svc"><div class="ico">ES</div><h3>Free estimates</h3><p>Describe the job and get a quote before any work starts.</p><span class="placeholder">Confirm offer</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--soft)">
+  <div class="wrap">
+    <h2 class="sec-head">What customers say</h2>
+    <p class="sec-sub">Rated 4.5 on Google from 17 reviews.</p>
+    <div class="quote-box">
+      <blockquote>&ldquo;Great service really reliable and professional.&rdquo;</blockquote>
+      <div class="meta">Google review<br>Replace with more verified reviews, with permission.</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2 class="sec-head" style="color:#fff">Call or request a quote</h2>
+      <p class="sec-sub">Call for urgent work or send a request for a quote.</p>
+      <a href="tel:+16303199741" class="bigphone">(630) 319-9741</a>
+    </div>
+    <form class="form" id="booking">
+      <label>Name<input name="name" required></label>
+      <label>Phone<input name="phone" type="tel" required></label>
+      <label>What do you need?<textarea name="notes" required></textarea></label>
+      <button type="submit">Request a quote</button>
+      <p class="ok" id="ok">Thanks. We'll call you back.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="in">
+    <span>&copy; Perez Handyman Chicago. Business details from public listings.</span>
+    <span>Concept page.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('booking').addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('ok').style.display = 'block';
+  e.target.reset();
+});
+</script>
+</body>
+</html>
